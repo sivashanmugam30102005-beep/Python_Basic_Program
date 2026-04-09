@@ -1,0 +1,14 @@
+Name="siva";
+Regno=192314019;
+PhoneNumber=6369989611;
+Branch="Mechanical Engineering";
+College="Saveetha University";
+Age=21;
+City="vellore";
+print(Name);
+print(Regno);
+print(PhoneNumber);
+print(Branch);
+print(College);
+print(Age);
+print(City);
